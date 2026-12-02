@@ -2,45 +2,73 @@
 <html lang="es">
 
 <head>
- <metacharset="UTF-8">
+ <meta charset="UTF-8">
  <title> ENCENDIENDO UN LED </title>
 <style>
-   @media screend and (max-whidth:600px)
-{
-.tabla{whit:100% ¡important;max-width:100%
-         height:auto;
+@media screen and (max-width:600px) {
+.imagen img{
+        width:100% !important;
+        max-width:100%;
+        height:auto;
+        display: block;
 }
- 
-.divclass{whit:100% ¡important;max-width:100%
-          margin:0px auto;}  
-  
-.imagen{whit:100% ¡important;max-width:100%
-        margin:0px auto;} 
-
-.video{whit:100% ¡important;max-width:100%
-       margin:0px auto;} 
-
-.linea{whit:100% ¡important;max-width:100%
-       margin:0px auto;} 
-
-.actividad{whit:100% ¡important;max-width:100%
-           margin:0px auto;} 
-
+.cabezotes img{
+        width:100% !important;
+        max-width:100% !important;
+        height:auto !important;
+        min-width:0  !important;
+        box-sizing: border-box !important;
+        overflow: hidden;
 }
-  </style>
+        
+  .forzar-ajuste {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+  }
+.div_ppal{
+ width:100% !important;
+ max-width:100%;
+ margin:0px auto;
+}
+.audios audio{
+ width:100% !important;
+ max-width:100%;
+ margin:0px auto;  
+}  
+.videos video{
+ width:100% !important;
+ max-width:100% !important;
+ min-width:0  !important;
+box-sizing: border-box !important;
+}  
+   .forzar-video {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+  }
+}  
+</style>  
 </head>
 <body>
-<div class="divclass" style="width:60%;background-color:#F0F8FC;margin:auto;text-align:center">
-<img src="principal.jpeg" alt="encabezado" style="width:100%;margin:auto;text-align:center;height:200px"> 
+<div class="div_ppal"  style="width:50%;background-color:#F0F8FC;margin:auto;text-align:center">
+<div class="cabezotes">
+<img class="forzar-ajuste" src="principal.jpeg" alt="encabezado" style="width:100%;margin:auto;text-align:center;height:200px"> 
 
 <h1 style="text-align:center;font-family:Segoe UI;color:black">¡APRENDE A ENCENDER UN LED!</h1>
 <hr style="width:800px;height:4px;background-color:#16406B" class="linea>
 
 <p style="text-align:center">
-<img  src="remplazo pag 1.jpeg" alt="armando led" class="imagen" style="width:600px;height:350px"> 
+<img class="imagen" src="remplazo pag 1.jpeg" alt="armando led"  style="width:600px;height:350px"> 
 </p>
 <p style="text-align:center;font-family:Segoe UI;padding:0px 10px;font-size:18px"> No solo es encender un LED, es ir más allá del LED...  </p>
-<audio src="AUDIO PRINCIPAL.mp3" controls> </audio>
+<audio class="audios" src="AUDIO PRINCIPAL.mp3" controls> </audio>
 <br><br>
 
            <details>
@@ -56,7 +84,7 @@
 <details>
 <summary style="background-color:#16406B;padding:9px 20px;text-align:left;font-size:20px;color:white;font-family:Segoe UI">¡Lo que necesitas saber!</SUMMARY>
 <h1 style="text-align:center;font-family:Segoe UI;padding:0px 10px;font-size:23px"> Todo lo que necesitas para empezar… </h1>
-<img src="Lo que necesitas.png" alt="lo que necesitas" class="imagen" style="width:400px;height:200px"> 
+<img class="imagen" src="Lo que necesitas.png" alt="lo que necesitas"  style="width:400px;height:200px"> 
 <br><br>
 
   <details>
